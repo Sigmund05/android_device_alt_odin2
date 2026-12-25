@@ -1,0 +1,6 @@
+[
+  {
+    "repository": "android_device_alt_odin-common",
+    "target_path": "device/alt/odin-common"
+  }
+]
